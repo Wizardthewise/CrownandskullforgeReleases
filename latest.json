@@ -1,0 +1,8 @@
+{
+  "versionCode": 50,
+  "versionName": "1.50.0",
+  "apk": "CrownSkullSpellForge-v50.apk",
+  "sha256": "92bbf5ee0b6cc664970d8202d4da098e6408fe22026571e16ae3e621988aba31",
+  "notes": "Update button: install new versions straight from GitHub. Ring of the Skull is a single dot. One Inventory card. Crown/Skull now in the Overview card. Removed the Record Spent buttons.",
+  "publishedAt": "2026-12-03T19:40:43.211Z"
+}
