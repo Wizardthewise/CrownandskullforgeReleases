@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "1.51.0",
-  "apk": "CrownSkullSpellForge-v51.apk",
-  "sha256": "72a8401102c50a8b9d0a748f9287290c4564a69211d6e3beb91a1951a1a7611c",
-  "notes": "Test release to check the Update button. No other changes since 1.50.0.",
-  "publishedAt": "2026-12-03T19:53:40.243Z"
+  "versionCode": 52,
+  "versionName": "1.52.0",
+  "apk": "CrownSkullSpellForge-v52.apk",
+  "sha256": "146a3e77efea3d7d8208872418dfde56859c94dbb1cc4cd3fcbe7516d572718b",
+  "notes": "Update button now works on networks that block GitHub's file server: it falls back to the GitHub API and the jsDelivr mirror.",
+  "publishedAt": "2026-12-03T20:01:33.914Z"
 }
