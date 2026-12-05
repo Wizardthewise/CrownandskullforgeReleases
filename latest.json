@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "1.54.0",
-  "apk": "CrownSkullSpellForge-v54.apk",
-  "sha256": "6cb9708e560223e71360bc67243578d564bf9d290d6a45e9f99c2b7e398c936c",
-  "notes": "The Update button now only appears when a new version is available.",
-  "publishedAt": "2026-12-04T23:19:00.565Z"
+  "versionCode": 55,
+  "versionName": "1.55.0",
+  "apk": "CrownSkullSpellForge-v55.apk",
+  "sha256": "324a1d15227aabd46e10e177c621387852d4e7675b5651bfac4dca3686ee440f",
+  "notes": "Versions are now also published as GitHub Releases. No app changes since 1.54.0.",
+  "publishedAt": "2026-12-05T00:09:33.356Z"
 }
