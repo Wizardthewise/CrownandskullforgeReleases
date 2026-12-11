@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "1.56.0",
-  "apk": "CrownSkullSpellForge-v56.apk",
-  "sha256": "1f5931073f2dd7cc7d80f8967587e3749c5c1171d1b120fef4efc672f780bc44",
-  "notes": "Hero Point, Spell Research and Upgrade logs now open on their own page (View Log). The Upgrade card no longer shows the Earned HP box or rules text.",
-  "publishedAt": "2026-12-11T17:57:51.920Z"
+  "versionCode": 57,
+  "versionName": "1.57.0",
+  "apk": "CrownSkullSpellForge-v57.apk",
+  "sha256": "9fbdc9bc1272fa2baaf1e7d804d1f6e3161ca03f395e3a58db151c1f2421773d",
+  "notes": "The Overview card no longer shows the Hero Points / Research tiles (they're on the Hero Points & Spell Research card).",
+  "publishedAt": "2026-12-11T19:09:05.978Z"
 }
