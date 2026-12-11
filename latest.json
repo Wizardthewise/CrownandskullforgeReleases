@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.55.0",
-  "apk": "CrownSkullSpellForge-v55.apk",
-  "sha256": "324a1d15227aabd46e10e177c621387852d4e7675b5651bfac4dca3686ee440f",
-  "notes": "Versions are now also published as GitHub Releases. No app changes since 1.54.0.",
-  "publishedAt": "2026-12-05T00:09:33.356Z"
+  "versionCode": 56,
+  "versionName": "1.56.0",
+  "apk": "CrownSkullSpellForge-v56.apk",
+  "sha256": "1f5931073f2dd7cc7d80f8967587e3749c5c1171d1b120fef4efc672f780bc44",
+  "notes": "Hero Point, Spell Research and Upgrade logs now open on their own page (View Log). The Upgrade card no longer shows the Earned HP box or rules text.",
+  "publishedAt": "2026-12-11T17:57:51.920Z"
 }
