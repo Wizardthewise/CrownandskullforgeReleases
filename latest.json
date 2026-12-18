@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "1.59.0",
-  "apk": "CrownSkullSpellForge-v59.apk",
-  "sha256": "6da955b62de6828a771e7a5d060b62cdf284e360baebf6840041dc6f33e8eeea",
-  "notes": "Log entries (Hero Points, Spell Research, Upgrades) now have a Change Date button to correct when they happened.",
-  "publishedAt": "2026-12-12T01:06:50.154Z"
+  "versionCode": 60,
+  "versionName": "1.60.0",
+  "apk": "CrownSkullSpellForge-v60.apk",
+  "sha256": "b853a06b99cec711d03acf0ea93ca08f67feef32464cf205a061c8fb8efed64e",
+  "notes": "Wizard paths: choose Starfallen, Ancient One or Demonologist in Upgrade Character and buy tiered advancements with earned Hero Points, including bargain and tether tattoos.",
+  "publishedAt": "2026-12-18T23:16:16.894Z"
 }
