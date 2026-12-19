@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "1.61.0",
-  "apk": "CrownSkullSpellForge-v61.apk",
-  "sha256": "c0f0b2c8c722dd297257127086983424d925726cab4150bf4144730ac40af403",
-  "notes": "Wild magic calculator: build a wild spell, see the D20 target (Magic minus value), roll it with the losing-control table. Ineffable is blocked.",
-  "publishedAt": "2026-12-19T00:00:12.781Z"
+  "versionCode": 62,
+  "versionName": "1.62.0",
+  "apk": "CrownSkullSpellForge-v62.apk",
+  "sha256": "a279a447fde6fd2461d1f2a3edae06ea18531e8ec3ace4a72419e07bd65162ea",
+  "notes": "Wild magic: Campfire magic and Cannot be customized are now blocked on wild spells, along with Ineffable.",
+  "publishedAt": "2026-12-19T01:02:23.251Z"
 }
