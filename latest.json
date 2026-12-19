@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "1.60.0",
-  "apk": "CrownSkullSpellForge-v60.apk",
-  "sha256": "b853a06b99cec711d03acf0ea93ca08f67feef32464cf205a061c8fb8efed64e",
-  "notes": "Wizard paths: choose Starfallen, Ancient One or Demonologist in Upgrade Character and buy tiered advancements with earned Hero Points, including bargain and tether tattoos.",
-  "publishedAt": "2026-12-18T23:16:16.894Z"
+  "versionCode": 61,
+  "versionName": "1.61.0",
+  "apk": "CrownSkullSpellForge-v61.apk",
+  "sha256": "c0f0b2c8c722dd297257127086983424d925726cab4150bf4144730ac40af403",
+  "notes": "Wild magic calculator: build a wild spell, see the D20 target (Magic minus value), roll it with the losing-control table. Ineffable is blocked.",
+  "publishedAt": "2026-12-19T00:00:12.781Z"
 }
